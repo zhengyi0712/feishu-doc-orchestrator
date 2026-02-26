@@ -1,0 +1,38 @@
+# Feishu Config
+feishu-config.env
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Output
+output/
+
+# Workflow temp files
+workflow/feishu-doc-runs/
+workflow/feishu-logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Skill package
+*.tar.gz
+*.tgz
